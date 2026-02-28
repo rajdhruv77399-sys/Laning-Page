@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MainCrafts | Build Smarter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="loader"></div>
+</div>
+
+<header>
+    <div class="logo">MainCrafts</div>
+
+    <nav id="nav">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li class="services">
+                <a href="#">Services <i class="fa fa-chevron-down"></i></a>
+                <ul class="dropdown">
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">App Development</a></li>
+                    <li><a href="#">UI/UX Design</a></li>
+                </ul>
+            </li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="right-controls">
+        <div class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </div>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+</header>
+
+<section class="hero" id="hero">
+    <div class="hero-content">
+        <h1>Build Smarter with <span>MainCrafts</span></h1>
+        <p>Crafting modern, scalable & powerful digital experiences.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h2 class="section-title">Why Choose Us</h2>
+
+    <div class="features-container">
+        <div class="card">
+            <i class="fas fa-bolt"></i>
+            <h3>Fast Performance</h3>
+            <p>Optimized speed for seamless experience.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-mobile-screen"></i>
+            <h3>Responsive</h3>
+            <p>Perfect across all devices.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-layer-group"></i>
+            <h3>Scalable</h3>
+            <p>Built to grow with your business.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-shield-halved"></i>
+            <h3>Secure</h3>
+            <p>Advanced protection system.</p>
+        </div>
+    </div>
+</section>
+
+<footer id="footer">
+    <p>© 2025 MainCrafts | Privacy | Terms | Contact</p>
+</footer>
+
+<script>
+    // Preloader
+    window.addEventListener("load", function () {
+        document.getElementById("preloader").style.display = "none";
+    });
+
+    // Mobile menu
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+
+    // Dark/Light Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    themeToggle.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+
+        if(document.body.classList.contains('light-mode')){
+            themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        } else {
+            themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        }
+    });
+</script>
+
+</body>
+</html>
